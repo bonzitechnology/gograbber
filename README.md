@@ -1,4 +1,4 @@
-[![ko-fi](https://img.shields.io/badge/Ko--fi-Support%20me-72a4f2?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/F4R628CDZE)
+[![Support me on Ko-fi](https://storage.ko-fi.com/cdn/kofi3.png?v=3)](https://ko-fi.com/F4R628CDZE)
 
 # gograbber 🕵️‍♂️
 
